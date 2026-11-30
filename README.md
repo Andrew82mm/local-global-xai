@@ -33,6 +33,7 @@ notebooks/                 эксперименты, по порядку
   07_e2_semisynthetic.ipynb    E2: полусинтетика на реальных признаках
   08_e2_report.ipynb           рисунки отчёта E2 и аддитивный контроль
   09_e3_real.ipynb             E3: реальные черты, перестановки и устойчивость
+  10_e4_causes.ipynb           E4: разбор причин расхождений
 src/xai_consistency/       общий код
   data.py                    кеш реальных данных и 34 признака
   synthetic.py               синтетика с известной истиной
@@ -62,6 +63,18 @@ uv run jupyter nbconvert --to notebook --execute --stdout --ExecutePreprocessor.
 
 Для проверки с сокращённым числом прогонов добавьте `E3_SMOKE=1` перед командой.
 Для полного пересчёта задайте `E3_RECOMPUTE=1`.
+
+## Воспроизведение E4
+
+Откройте [ноутбук E4](notebooks/10_e4_causes.ipynb) с тем же локальным кешем
+признаков, что и для E3. Ноутбук использует и сохраняет агрегаты `results/e4_*.csv`.
+
+```bash
+uv run jupyter nbconvert --to notebook --execute --stdout --ExecutePreprocessor.timeout=-1 notebooks/10_e4_causes.ipynb > /dev/null
+```
+
+Для прогона с сокращённым числом повторов задайте `E4_SMOKE=1`, для полного
+пересчёта задайте `E4_RECOMPUTE=1`.
 
 ## Промежуточные отчёты
 
