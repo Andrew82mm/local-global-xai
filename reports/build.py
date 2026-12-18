@@ -22,6 +22,8 @@ for name in NAMES:
     if not src.exists():
         print(f"нет {src.name}, пропуск")
         continue
-    out = REPORTS / f"{name}.pdf"
+    # Основной coursework.pdf собирается из LaTeX.
+    output_name = "coursework_typst" if name == "coursework" else name
+    out = REPORTS / f"{output_name}.pdf"
     typst.compile(str(src), output=str(out), root=str(ROOT))
     print(f"{out.relative_to(ROOT)}")

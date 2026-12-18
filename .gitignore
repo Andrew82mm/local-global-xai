@@ -18,3 +18,11 @@ results/e2_fig*/
 
 # Личный план работы
 docs/plan.md
+
+# Локальная сборка LaTeX
+/reports/build/
+/reports/coursework_overleaf*.pdf
+/reports/coursework_overleaf*.zip
+/presentation/build/
+/presentation/presentation_overleaf.zip
+/reports/coursework_typst.pdf
